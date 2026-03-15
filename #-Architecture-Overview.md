@@ -1,5 +1,4 @@
 
-
 MatchmakerBook is part of a broader matchmaking platform that helps professional matchmakers manage candidate profiles and reduce manual data entry.
 
 The system supports multiple profile ingestion workflows and delivers structured candidate data into the iOS app for profile review, search, and communication.
