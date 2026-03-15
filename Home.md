@@ -1,15 +1,4 @@
-MatchmakerBook Architecture Wiki
-
----
-This wiki documents the architecture and major workflows of the MatchmakerBook platform.
-
-The system helps professional matchmakers convert resumes and candidate information into structured, searchable profiles while minimizing manual data entry.
-
----
-
-## Architecture Pages
-
-### System Architecture
+## System Architecture
 
 • [Architecture Overview](Architecture-Overview)
 
@@ -17,7 +6,7 @@ Explains the overall system architecture including the iOS app, Firebase backend
 
 ---
 
-### Data Ingestion Pipelines
+## Data Ingestion Pipelines
 
 • [Resume OCR Pipeline](Resume-OCR-Pipeline)
 
