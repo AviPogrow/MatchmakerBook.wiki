@@ -1,6 +1,6 @@
 ## System Architecture
 
-• [[Architecture Overview]]
+• [[# Architecture Overview]]
 
 Explains the overall system architecture including the iOS app, Firebase backend, and data ingestion pipelines.
 
