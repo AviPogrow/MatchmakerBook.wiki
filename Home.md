@@ -16,6 +16,6 @@ Describes how scanned paper resumes are converted into structured profile data u
 
 Explains how resumes can be imported directly from other apps using the iOS Share Extension, App Groups, and deep linking.
 
-• [[Client Profile Pipeline]]
+• [[# Client Profile Pipeline]]
 
 Explains how candidate profiles submitted through a web portal are reviewed in Google Sheets and synchronized into Firebase before appearing in the iOS app.
