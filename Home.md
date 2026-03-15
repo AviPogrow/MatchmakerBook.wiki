@@ -8,11 +8,11 @@ Explains the overall system architecture including the iOS app, Firebase backend
 
 ## Data Ingestion Pipelines
 
-• [[Resume OCR Pipeline]]
+• [[# Resume OCR Pipeline]]
 
 Describes how scanned paper resumes are converted into structured profile data using Vision OCR and text parsing.
 
-• [[Share Extension Flow]]
+• [[# Share Extension Flow]]
 
 Explains how resumes can be imported directly from other apps using the iOS Share Extension, App Groups, and deep linking.
 
