@@ -1,4 +1,6 @@
+MatchmakerBook Architecture Wiki
 
+---
 This wiki documents the architecture and major workflows of the MatchmakerBook platform.
 
 The system helps professional matchmakers convert resumes and candidate information into structured, searchable profiles while minimizing manual data entry.
